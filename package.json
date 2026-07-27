@@ -10,8 +10,9 @@
   "type": "commonjs",
   "devDependencies": {
     "@azure/identity": "^4.13.1",
+    "@azure/microsoft-playwright-testing": "^1.0.0-beta.9",
     "@azure/playwright": "^1.1.6",
-    "@playwright/test": "^1.60.0",
+    "@playwright/test": "^1.62.0",
     "@types/node": "^25.9.2"
   }
 }
